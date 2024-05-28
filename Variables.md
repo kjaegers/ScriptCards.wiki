@@ -24,7 +24,7 @@ Example:
   --+Location|[&FlavorText]
 ```
 
-A string variable can contain just about any text, however there are some character sequences that will be misinterpreted by the Roll20 chat server. In that case, it is necessary to build the string variable in multiple pieces. This trick can also be useful when you want to use some character sequences in strings or output that would be clobbered by the chat server for example, which the chat server will interpret as an Inline Roll.
+A string variable can contain just about any text, however there are some character sequences that will be misinterpreted by the Roll20 chat server. In that case, it is necessary to build the string variable in multiple pieces. This trick can also be useful when you want to use some character sequences in strings or output that would be clobbered by the chat server for example `[[`, which the chat server will interpret as an Inline Roll.
 
 This can be accomplished by splitting the string into pieces during its creation. For example:
 
@@ -38,10 +38,9 @@ This can be accomplished by splitting the string into pieces during its creation
   --&obrac|[ --&cbrac|]
 ```
 
-The code above defines several string that are generally useful in scripts. (build in two parts, and { can be used to initiate a roll query as part of a button without the chat server asking the question when the overall script is run. is similarly used for attribute references, while shows an example of escaping an HTML sequence that would be replaced by the chat server incorrectly.
+The code above defines several strings that are generally useful in scripts. `&QB` (built in two parts), `?` and `{` can be used to initiate a roll query as part of a button without the chat server asking the question when the overall script is run. `&AB` is similarly used for attribute references, while shows an example of escaping an HTML sequence that would be replaced by the chat server incorrectly.
 
-The and strings use HTML escaping to assign emojis to strings, while uses a substring reference to create a variable that just includes a space (since a space at the end of a line, including a variable assignment will be stripped out by the parser). Finally, and are opening and closing brackets to allow for type structures.
+The `&BED` and `&CLOCK` strings use HTML escaping to assign emojis to strings, while uses a substring reference to create a variable that just includes a space (since a space at the end of a line, including a variable assignment will be stripped out by the parser). Finally `&obrac` and `&cbrac` and are opening and closing brackets to allow for `[[` type structures.
 
 ## Predefined String Variables
 There are a handful of variables assigned automatically when a ScriptCard is executed that can be used in your script to retrieve information about some game conditions when the script was executed:
-
