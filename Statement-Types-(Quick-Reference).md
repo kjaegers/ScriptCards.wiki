@@ -3,7 +3,7 @@ The following table summarizes the available ScriptCards statement types:
 | Identifier | Statement Type | Tag | Content | Notes |
 | ---------- | -------------- | --- | ------- | ----- |
 | [[--/\|Statement-Type:-Comment-(‐‐Backslash)]] | Comment | unused | unused | The --/ sequence is used to add comments to a script. No processing will take place on a --/ line, so the tag and comment can be freely used to add notes to your code. |
-| --\ | Console Log | unused | Log Text | Log the content to the API console log. |
+| [[--\ \|Statement-Type:-Console-Log-(‐‐%5C)]] | Console Log | unused | Log Text | Log the content to the API console log. |
 | --# | Set Parameter | Parameter name | Desired parameter value | Parameters generally control the behavior of large segments of the output card. Things like the Title of the card, the colors of the header and rows, etc. There are also parameters that control how various features of the card behave (like "usehollowdice"). |
 | --+ | Direct Output | Free Text - Is output in bold at start of the line. | Output in normal text after Tag | Direct Output statements are what creates row sections on the output card. A script without any direct output sections will end up looking similar to the sample at the start of this wiki (the !script {{ }} script) because all other statement types do not create output lines. |
 | --= | Assign Roll Variable | Variable Name | Roll Equation (or text) to assign | Roll/Numeric variables are assigned with this command. The content will be processed as a dice roll, and various properties will be set along with the numeric results. |
