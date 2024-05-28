@@ -134,3 +134,9 @@ Several array commands deal with inserting, removing, and modifying elements:
 * `sort` sorts the elements in the array in ascending order
 * `stringify` returns a string variable that includes each array element separated by the default semicolon (;) or (new in 1.6.7) the current #parameterdelimeter
 
+## Predefined Arrays
+As with string variables, there is an array created automatically by ScriptCards when a script executes if there are tokens selected in the VTT.
+
+| Array | Value |
+| --- | --- |
+| SC_SelectedTokens | Array containing the Token IDs of any tokens selected by the user when the script is executed |
