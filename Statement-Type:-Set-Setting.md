@@ -72,13 +72,13 @@ If a fully qualified hex value is used (ie, #00ff00) that will also be accepted.
 | --- | --- | --- | --- |
 | hideTitleCard | If set to any non-default value, the top portion of the card (title and subtitle area) will not be included on the output | 0 | Global |
 | titleCardBackground | A hex color code representing the background color of the title area. | #1c6ea4 | Global |
-| titlecardBackgroundImage | Specify an image (content for a CSS background-image tag) for the title card area. Example: --#titlecardbackground\|url('https://s3.amazonaws.com/files.d20.io/images/248538196/c9xft1A2jWNqOkBsxQwyLQ/max.jpg?1633278017'); background-size: 100% 100%; background-repeat: no-repeat; | none | Global |
+| titlecardBackgroundImage | Specify an image (content for a CSS background-image tag) for the title card area. Example: <br/>`--#titlecardbackground\|url('https://path/to/image'); background-size: 100% 100%; background-repeat: no-repeat;` | none | Global |
 | titleFontLineHeight | Line spacing on the title area | 1.2em | Global |
 | titleFontFace | Name of the font used on the title area | Contrail One | Global |
 | titleFontSize | Size of the title font | 1.2em | Global |
 | titleFontColor | Color of the text on the card title | #FFFFFF | Global |
 | titleCardBottomBorder | Border CSS specifier for the bottom of the title card area | 2px solid #444444; | Global |
-| titleCardGradient | If set to non-zero value, will place a vertical gradient on the title card area. Using the SC-Utility script is highly encouraged as it makes setting gradients very easy (along with tons of other benefits). Example 1: --#titlecardbackgroundimage| linear-gradient( to right, Lavender, MediumPurple, Indigo ); Example 2: --#titlecardbackgroundimage\|radial-gradient( ellipse farthest-side at left top, LightGreen, MediumSeaGreen, DarkOliveGreen ). | 0 | Global |
+| titleCardGradient | If set to non-zero value, will place a vertical gradient on the title card area. Using the SC-Utility script is highly encouraged as it makes setting gradients very easy (along with tons of other benefits). Example 1: <br/>`--#titlecardbackgroundimage\|linear-gradient( to right, Lavender, MediumPurple, Indigo );` Example 2: <br/>`--#titlecardbackgroundimage\|radial-gradient(ellipse farthest-side at left top, LightGreen, MediumSeaGreen, DarkOliveGreen)` | 0 | Global |
 | title | Text displayed in the title area of the card | ScriptCards | Global |
 
 ### Subtitle Settings
@@ -100,8 +100,8 @@ If a fully qualified hex value is used (ie, #00ff00) that will also be accepted.
 | emoteFont | Name of the font used in emote area (above the title of the output card) | font-family: Georgia, serif; font-weight: bold; | Global |
 | emoteFontSize | Size of the font used in the emote area | 14px | Global |
 | emoteFontColor | Color of the font in the emote area | None (Empty) | Global |
-| emoteSourceTokenSize | Specify the size of the Source Token image (left side image) in pixels. NOTE: Do not include the "px" on the end like other size settings as the script automatically adds "px" after the number. Image of example usage: https://cdn.discordapp.com/attachments/855799249366155284/1109262372239056927/sc_tokensizes.png | 50 | Global |
-| emoteTargetTokenSize | Specify the size of the Target Token image (right side image) in pixels. NOTE: Do not include the "px" on the end like other size settings as the script automatically adds "px" after the number. Image of example usage: https://cdn.discordapp.com/attachments/855799249366155284/1109262372239056927/sc_tokensizes.png | 50 | Global |
+| emoteSourceTokenSize | Specify the size of the Source Token image (left side image) in pixels. NOTE: Do not include the "px" on the end like other size settings as the script automatically adds "px" after the number. | 50 | Global |
+| emoteTargetTokenSize | Specify the size of the Target Token image (right side image) in pixels. NOTE: Do not include the "px" on the end like other size settings as the script automatically adds "px" after the number. | 50 | Global |
 | emoteSourceTokenOverride | Specify the URL of the image that will override the avatar that represents the Source Token (left side image) in the emote section, if emoteState is set to display the emote section. | 0 | Global |
 | emoteTargetTokenOverride | Specify the URL of the image that will override the avatar that represents the Target Token (right side image) in the emote section, if emoteState is set to display the emote section. | 0 | Global |
 | emoteText | Text to display in the emote portion of the card | None (Empty) | Global |
@@ -112,8 +112,8 @@ If a fully qualified hex value is used (ie, #00ff00) that will also be accepted.
 | evenRowBackground | Hex code for the background color for even rows | #eeeeee | Per-Line |
 | oddRowBackground | Hex code for the background color for odd rows | #d0e4f5 | Per-Line |
 | bodyBackgroundImage | Specify an image (content for a CSS background-image tag) for the body area | none | Global |
-| evenRowBackgroundImage | Specify an image (content for a CSS background-image tag) for the even card rows Example: --#evenRowBackgroundImage\|url('https://s3.amazonaws.com/files.d20.io/images/248538196/c9xft1A2jWNqOkBsxQwyLQ/max.jpg?1633278017'); background-size: 100% 100%; background-repeat: no-repeat; | none | Per-Line |
-| oddRowBackgroundImage | Specify an image (content for a CSS background-image tag) for the odd card rows Example: --#oddRowBackgroundImage\|url('https://s3.amazonaws.com/files.d20.io/images/248538196/c9xft1A2jWNqOkBsxQwyLQ/max.jpg?1633278017'); background-size: 100% 100%; background-repeat: no-repeat; | none | Per-Line |
+| evenRowBackgroundImage | Specify an image (content for a CSS background-image tag) for the even card rows Example: <br/>`--#evenRowBackgroundImage\|url('https://path/to/image'); background-size: 100% 100%; background-repeat: no-repeat;` | none | Per-Line |
+| oddRowBackgroundImage | Specify an image (content for a CSS background-image tag) for the odd card rows Example: <br/>`--#oddRowBackgroundImage\|url('https://path/to/image'); background-size: 100% 100%; background-repeat: no-repeat;` | none | Per-Line |
 | LineHeight | Vertical size of each line on the output card | normal | Per-Line |
 | bodyFontFace | Name of the font used in the card rows | Helvetica | Global |
 | bodyFontSize | Size of the text in the card rows | 14px | Global |
@@ -147,7 +147,7 @@ If a fully qualified hex value is used (ie, #00ff00) that will also be accepted.
 | Name | Effect/Use | Default Value | Type |
 | --- | --- | --- | --- |
 | buttonBackground | Background color for buttons created with [button][/button] | #1C6EA4 | Per-Line |
-| buttonBackgroundImage | A CSS specifier for a background image to use for buttons (i.e. url(...);) Example: --#buttonBackgroundImage\|url('https://s3.amazonaws.com/files.d20.io/images/248538196/c9xft1A2jWNqOkBsxQwyLQ/max.jpg?1633278017'); background-size: 100% 100%; background-repeat: no-repeat; | empty | Per-Line |
+| buttonBackgroundImage | A CSS specifier for a background image to use for buttons (i.e. url(...);) Example: <br/>`--#buttonBackgroundImage\|url('https://path/to/image'); background-size: 100% 100%; background-repeat: no-repeat;` | empty | Per-Line |
 | buttonFontSize | Text size for captions on buttons created with [button][/button] | x-small | Per-Line |
 | buttonFontFace | Font Family specifier for captions on buttons created with [button][/button] | Tahoma | Per-Line |
 | buttonTextColor | Text color of labels on buttons created with [button][/button] | #FFFFFF | Per-Line |
