@@ -20,7 +20,7 @@ String Variables are assigned with the statement `--&` and are referenced using 
 Example:
 
 ```
-  --&FlavorText|You are standing in an open field west of a white house, with a boarded front door.
+  --&FlavorText|You are standing in an open field west of a white house.
   --+Location|[&FlavorText]
 ```
 
@@ -44,3 +44,11 @@ The `&BED` and `&CLOCK` strings use HTML escaping to assign emojis to strings, w
 
 ## Predefined String Variables
 There are a handful of variables assigned automatically when a ScriptCard is executed that can be used in your script to retrieve information about some game conditions when the script was executed:
+
+| Variable | Value |
+| --- | --- |
+| SendingPlayerID | Contains the object ID of the player that sent the macro |
+| SendingPlayerName | Contains the display name of the player |
+| SendingPlayerColor | Contains the color code associated with the player |
+| SenginPlayerSpeakingAs | The contents of the "Speaking As" dropdown windows |
+| SendingPlayerIsGM | Contains 1 if the player is a GM, and 0 if the player is not |
