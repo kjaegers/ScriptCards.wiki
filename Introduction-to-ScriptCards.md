@@ -73,3 +73,40 @@ Will produce just a title card that displays “ScriptCards” as the name:
 ![ScriptCards Blank](https://github.com/kjaegers/ScriptCards/blob/main/wiki_images/Scriptcard_blank.png?raw=true)
 
 Of course, this is just the bare essential macro and isn’t very useful. In order to produce output that is helpful for playing a Roll20 game, we need to include lines between the `{{` and `}}` that direct the API script as to what it should do.
+
+## Creating the lines of instruction that a Scriptcard uses
+
+Here is a more visual representation of the syntax used to create the various lines of instructions that Scriptcards needs in order to perform any tasks for you
+
+[double dashes] [statement identifier character] [tag section of the line] [pipe] [content section of the line]
+|  ----  Line  Type  Identifier  Section  ----  | ----  Tag Section  ---- | pipe | ---- CONTENT  SECTION ---- |
+
+Detailed example of instruction line syntax:
+
+```
+--#title|Longsword Attack
+```
+
+Let's break down the example and connect the dots back to the information you learned a few minutes ago. Let's go through each element individually:
+
+`--` is the "double dash" or "two dashes" that start every type of line.
+`#` is the statement identifier character, indicating that this line will be a "settings" statement.
+`title` is the statement Tag. For the "#" statement type, the Tag indicates what setting we will be updating.
+`|` separates the Tag from the Content
+`Longsword Attack` is the Content portion of the statement. In this case, it indicates what will be placed in the "title" setting.
+
+## A Note on whitespace
+ScriptCards lines are delimited by the `--` sequence. This means that whitespace before/after a line is ignored by the interpreter. The following two scripts are identical as far as the interpreter is concerned:
+
+```
+!script {{
+  --#title|Stealth Check
+  --=Roll|1d20 + @{selected|stealth}
+  --+|@{selected|token_name} attempts to move undetected...
+  --+Stealth|@{selected|token_name} rolled a [$Roll]
+}}
+```
+
+```
+!script{{--#title|Stealth Check--=Roll|1d20 + @{selected|stealth}--+|@{selected|token_name} attempts to move undetected...--+Stealth|@{selected|token_name} rolled a [$Roll]}}
+```
