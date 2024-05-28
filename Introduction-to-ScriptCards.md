@@ -70,6 +70,6 @@ A ScriptCard script is text written into the (either typed directly, pasted, or 
 
 Will produce just a title card that displays “ScriptCards” as the name:
 
-Scriptcard_blank.png
+![ScriptCards Blank](https://github.com/kjaegers/ScriptCards/blob/main/wiki_images/Scriptcard_blank.png?raw=true)
 
 Of course, this is just the bare essential macro and isn’t very useful. In order to produce output that is helpful for playing a Roll20 game, we need to include lines between the `{{` and `}}` that direct the API script as to what it should do.
