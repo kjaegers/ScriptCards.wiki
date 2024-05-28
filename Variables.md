@@ -15,7 +15,16 @@ In this case, we are creating a roll variable called `AttackRoll`. The content p
 A Roll Variable is referenced using the structure `[$VariableName]`. See the [[Referencing|Referencing]] for all of the additional information retrievable from a Roll Variable.
 
 ## String Variables
-String Variables are assigned with the statement and are referenced using notation. A string variable can contain just about any text, however there are some character sequences that will be misinterpreted by the Roll20 chat server. In that case, it is necessary to build the string variable in multiple pieces. This trick can also be useful when you want to use some character sequences in strings or output that would be clobbered by the chat server for example, which the chat server will interpret as an Inline Roll.
+String Variables are assigned with the statement `--&` and are referenced using the `[&VariableName]` notation. 
+
+Example:
+
+```
+  --&FlavorText|You are standing in an open field west of a white house, with a boarded front door.
+  --+Location|[&FlavorText]
+```
+
+A string variable can contain just about any text, however there are some character sequences that will be misinterpreted by the Roll20 chat server. In that case, it is necessary to build the string variable in multiple pieces. This trick can also be useful when you want to use some character sequences in strings or output that would be clobbered by the chat server for example, which the chat server will interpret as an Inline Roll.
 
 This can be accomplished by splitting the string into pieces during its creation. For example:
 
