@@ -11,7 +11,7 @@ image backgrounds, and many, many more)
 *[[Variables|Variables]]* – String variables and Roll variables. Roll variables can be set using a built-in roll parser that can reference
 other variables and values when creating Rolls, as well as a number of other math related modifiers.  
 
-*[[Arrays|Arrays)]]* – Arrays can be defined directly in your scripts or sourced from game information (e.g. status markers on tokens, etc.)   
+*[[Arrays|Arrays]]* – Arrays can be defined directly in your scripts or sourced from game information (e.g. status markers on tokens, etc.)   
 
 *[[Looping|Looping]]* – For...Next, While, Until, and ForEach loops. Includs the ability to break out of the current loop execution or exit the loop entirely. Loops support start, end, and step values.  
 
